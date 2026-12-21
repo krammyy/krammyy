@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td width="61%" valign="middle">
-      <img src="assets/terminal-live.svg" width="100%" alt="krammyy terminal" />
+      <img src="assets/terminal-live.svg?v=2" width="100%" alt="krammyy terminal" />
     </td>
     <td width="39%" valign="middle" align="center">
       <picture>
