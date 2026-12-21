@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 66" width="510" height="66" role="img" aria-label="Core Areas">
+  <defs>
+    <style>
+      .tag { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12px; fill: #C9D1D9; font-weight: 500; }
+      .tag-accent { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; fill: #C4B5FD; font-weight: 600; }
+    </style>
+  </defs>
+
+  <!-- Row 1 -->
+  <rect x="0.5" y="0.5" width="74" height="27" rx="5" fill="#1B1830" stroke="#4C3B82"/>
+  <text x="37.5" y="18" text-anchor="middle" class="tag-accent">[enter]</text>
+
+  <rect x="82.5" y="0.5" width="70" height="27" rx="5" fill="#161B22" stroke="#30363D"/>
+  <text x="117.5" y="18" text-anchor="middle" class="tag">Android</text>
+
+  <rect x="160.5" y="0.5" width="60" height="27" rx="5" fill="#161B22" stroke="#30363D"/>
+  <text x="190.5" y="18" text-anchor="middle" class="tag">Kotlin</text>
+
+  <rect x="228.5" y="0.5" width="122" height="27" rx="5" fill="#161B22" stroke="#30363D"/>
+  <text x="289.5" y="18" text-anchor="middle" class="tag">Jetpack Compose</text>
+
+  <rect x="358.5" y="0.5" width="96" height="27" rx="5" fill="#161B22" stroke="#30363D"/>
+  <text x="406.5" y="18" text-anchor="middle" class="tag">UI Systems</text>
+
+  <!-- Row 2 -->
+  <rect x="0.5" y="36.5" width="68" height="27" rx="5" fill="#161B22" stroke="#30363D"/>
+  <text x="34.5" y="54" text-anchor="middle" class="tag">Python</text>
+
+  <rect x="76.5" y="36.5" width="110" height="27" rx="5" fill="#161B22" stroke="#30363D"/>
+  <text x="131.5" y="54" text-anchor="middle" class="tag">Product Craft</text>
+
+  <rect x="194.5" y="36.5" width="94" height="27" rx="5" fill="#161B22" stroke="#30363D"/>
+  <text x="241.5" y="54" text-anchor="middle" class="tag">AI Mentors</text>
+
+  <rect x="296.5" y="36.5" width="118" height="27" rx="5" fill="#161B22" stroke="#30363D"/>
+  <text x="355.5" y="54" text-anchor="middle" class="tag">Terminal UX</text>
+
+  <rect x="422.5" y="36.5" width="52" height="27" rx="5" fill="#161B22" stroke="#30363D"/>
+  <text x="448.5" y="54" text-anchor="middle" class="tag">Git</text>
+</svg>

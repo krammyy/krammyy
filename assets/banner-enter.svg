@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 228" width="900" height="228" role="img" aria-label="Flagship Project: Enter">
+  <defs>
+    <radialGradient id="glow" cx="82%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#5B21B6" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0E1018" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#FFFFFF" stroke-opacity="0.028" stroke-width="1"/>
+    </pattern>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .blink { animation: blink 1.1s steps(2, start) infinite; }
+      @keyframes blink { to { opacity: 0; } }
+    </style>
+  </defs>
+
+  <!-- Main container -->
+  <rect x="0.5" y="0.5" width="899" height="227" rx="8" fill="#0E1018" stroke="#24293B" stroke-width="1"/>
+  <rect x="1" y="1" width="898" height="226" rx="7" fill="url(#grid)"/>
+  <rect x="1" y="1" width="898" height="226" rx="7" fill="url(#glow)"/>
+  <!-- Left accent rail -->
+  <rect x="1" y="1" width="4" height="226" rx="2" fill="#A78BFA"/>
+
+  <!-- Left Column: Flagship Info -->
+  <text x="28" y="34" fill="#A78BFA" font-size="11" font-weight="700" letter-spacing="1.4" class="mono">FLAGSHIP // CLASSIFIED BUILD</text>
+  <rect x="252" y="21" width="98" height="18" rx="3" fill="#211A0E" stroke="#5A4217"/>
+  <text x="301" y="33.5" text-anchor="middle" fill="#F59E0B" font-size="10" font-weight="700" letter-spacing="0.8" class="mono">PRIVATE REPO</text>
+
+  <text x="28" y="76" fill="#F0F6FC" font-size="32" font-weight="800" letter-spacing="-0.5" class="mono">[ ENTER ]</text>
+
+  <text x="28" y="106" fill="#C9D1D9" font-size="14" class="sans">A pocket-sized terminal world with zero fake simulators.</text>
+  <text x="28" y="128" fill="#8B949E" font-size="13.5" class="sans">Real commands, real mistakes, interactive incidents, and an AI</text>
+  <text x="28" y="148" fill="#8B949E" font-size="13.5" class="sans">narrator (<tspan fill="#C4B5FD" font-weight="600">ENT-01</tspan>) that watches your screen and judges your typos.</text>
+
+  <!-- Bottom mini telemetry pills -->
+  <rect x="28" y="174" width="132" height="28" rx="5" fill="#141724" stroke="#262C42"/>
+  <text x="42" y="192" fill="#6E7681" font-size="10.5" class="mono">STATE:</text>
+  <text x="88" y="192" fill="#4ADE80" font-size="11" font-weight="700" class="mono">ACTIVE</text>
+
+  <rect x="170" y="174" width="154" height="28" rx="5" fill="#141724" stroke="#262C42"/>
+  <text x="184" y="192" fill="#6E7681" font-size="10.5" class="mono">NARRATOR:</text>
+  <text x="252" y="192" fill="#C4B5FD" font-size="11" font-weight="700" class="mono">HOSTILE</text>
+
+  <rect x="334" y="174" width="128" height="28" rx="5" fill="#141724" stroke="#262C42"/>
+  <text x="348" y="192" fill="#6E7681" font-size="10.5" class="mono">MERCY:</text>
+  <text x="398" y="192" fill="#F87171" font-size="11" font-weight="700" class="mono">0.00%</text>
+
+  <!-- Right Column: Terminal Window Mock -->
+  <rect x="492" y="22" width="384" height="184" rx="6" fill="#090A10" stroke="#262C42" stroke-width="1"/>
+  <!-- Window top bar -->
+  <rect x="493" y="23" width="382" height="26" rx="5" fill="#11131E"/>
+  <line x1="493" y1="49" x2="875" y2="49" stroke="#202538" stroke-width="1"/>
+  <circle cx="510" cy="36" r="4" fill="#3B3F54"/>
+  <circle cx="524" cy="36" r="4" fill="#3B3F54"/>
+  <circle cx="538" cy="36" r="4" fill="#A78BFA"/>
+  <text x="556" y="40" fill="#8B949E" font-size="10.5" class="mono">root@pocket:~# ./status</text>
+
+  <!-- Terminal lines -->
+  <text x="510" y="74" fill="#A78BFA" font-size="11.5" font-weight="700" class="mono">$</text>
+  <text x="524" y="74" fill="#E6EDF3" font-size="11.5" class="mono">enter --inspect</text>
+
+  <text x="510" y="98" fill="#4ADE80" font-size="11.5" font-weight="700" class="mono">[ OK ]</text>
+  <text x="562" y="98" fill="#C9D1D9" font-size="11.5" class="mono">environment : real, no training wheels</text>
+
+  <text x="510" y="119" fill="#4ADE80" font-size="11.5" font-weight="700" class="mono">[ OK ]</text>
+  <text x="562" y="119" fill="#C9D1D9" font-size="11.5" class="mono">narrator    : ENT-01 (sarcasm: MAX)</text>
+
+  <text x="510" y="140" fill="#F59E0B" font-size="11.5" font-weight="700" class="mono">[ -- ]</text>
+  <text x="562" y="140" fill="#8B949E" font-size="11.5" class="mono">public drop : when it stops offending me</text>
+
+  <text x="510" y="166" fill="#6E7681" font-size="11" class="mono">&gt; ENT-01: "Stop staring at the repo and</text>
+  <text x="510" y="184" fill="#6E7681" font-size="11" class="mono">  go fix your own broken paths."</text>
+  <rect x="742" y="174" width="7" height="12" fill="#A78BFA" class="blink"/>
+</svg>
