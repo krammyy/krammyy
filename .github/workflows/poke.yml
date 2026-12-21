@@ -26,10 +26,10 @@ jobs:
           data['pokes'] = count
           with open('data/pokes.json', 'w', encoding='utf-8') as f:
               json.dump(data, f, indent=2)
-          with open('assets/telemetry.svg', 'r', encoding='utf-8') as f:
+          with open('assets/tile-poke.svg', 'r', encoding='utf-8') as f:
               svg = f.read()
           svg = re.sub(r'(<!--POKE_COUNT-->)\d+(<!--/POKE_COUNT-->)', rf'\g<1>{count}\g<2>', svg)
-          with open('assets/telemetry.svg', 'w', encoding='utf-8') as f:
+          with open('assets/tile-poke.svg', 'w', encoding='utf-8') as f:
               f.write(svg)
           with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
               out.write(f'count={count}\n')
@@ -41,7 +41,7 @@ jobs:
         run: |
           git config user.name "ENT-01"
           git config user.email "115190865+krammyy@users.noreply.github.com"
-          git add data/pokes.json assets/telemetry.svg
+          git add data/pokes.json assets/tile-poke.svg
           git commit -m "ENT-01: logged poke #${{ steps.count.outputs.count }}"
           git push
 
