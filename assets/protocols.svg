@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 162" width="960" height="162" role="img" aria-label="Operating Protocols">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .sweep1 { animation: sw 4.5s linear infinite; }
+      .sweep2 { animation: sw 4.5s linear infinite 1.5s; }
+      .sweep3 { animation: sw 4.5s linear infinite 3.0s; }
+      @keyframes sw { 0% { transform: translateX(-80px); opacity: 0; } 20% { opacity: 1; } 80% { opacity: 1; } 100% { transform: translateX(320px); opacity: 0; } }
+    </style>
+    <clipPath id="c1"><rect x="1" y="29" width="306" height="4"/></clipPath>
+    <clipPath id="c2"><rect x="327" y="29" width="306" height="4"/></clipPath>
+    <clipPath id="c3"><rect x="653" y="29" width="306" height="4"/></clipPath>
+  </defs>
+
+  <text x="2" y="15" fill="#6E7681" font-size="11" letter-spacing="1.2" class="mono">$ cat /etc/krammyy.conf</text>
+
+  <!-- Card 1 -->
+  <rect x="0.5" y="28.5" width="307" height="133" rx="8" fill="#0B0D14" stroke="#23283A"/>
+  <rect x="1" y="29" width="306" height="2" fill="#2A2442"/>
+  <g clip-path="url(#c1)"><rect x="1" y="29" width="76" height="2" fill="#A78BFA" class="sweep1"/></g>
+  <text x="18" y="56" fill="#A78BFA" font-size="11" font-weight="700" letter-spacing="0.8" class="mono">01 // NO FAKE TOOLS</text>
+  <text x="18" y="83" fill="#E6EDF3" font-size="13.5" font-weight="600" class="sans">Build the real thing.</text>
+  <text x="18" y="107" fill="#8B949E" font-size="12.5" class="sans">If a sandbox lies about how systems</text>
+  <text x="18" y="125" fill="#8B949E" font-size="12.5" class="sans">behave, it wastes everyone's time.</text>
+  <text x="18" y="143" fill="#8B949E" font-size="12.5" class="sans">Real feedback beats safe illusions.</text>
+
+  <!-- Card 2 -->
+  <rect x="326.5" y="28.5" width="307" height="133" rx="8" fill="#0B0D14" stroke="#23283A"/>
+  <rect x="327" y="29" width="306" height="2" fill="#1E2C42"/>
+  <g clip-path="url(#c2)"><rect x="327" y="29" width="76" height="2" fill="#60A5FA" class="sweep2"/></g>
+  <text x="344" y="56" fill="#60A5FA" font-size="11" font-weight="700" letter-spacing="0.8" class="mono">02 // OBSESSIVE CRAFT</text>
+  <text x="344" y="83" fill="#E6EDF3" font-size="13.5" font-weight="600" class="sans">"Good enough" is broken.</text>
+  <text x="344" y="107" fill="#8B949E" font-size="12.5" class="sans">If a layout clips by two pixels or</text>
+  <text x="344" y="125" fill="#8B949E" font-size="12.5" class="sans">an animation feels cheap, it gets</text>
+  <text x="344" y="143" fill="#8B949E" font-size="12.5" class="sans">rebuilt from scratch until it hits.</text>
+
+  <!-- Card 3 -->
+  <rect x="652.5" y="28.5" width="307" height="133" rx="8" fill="#0B0D14" stroke="#23283A"/>
+  <rect x="653" y="29" width="306" height="2" fill="#3B2E16"/>
+  <g clip-path="url(#c3)"><rect x="653" y="29" width="76" height="2" fill="#F59E0B" class="sweep3"/></g>
+  <text x="670" y="56" fill="#F59E0B" font-size="11" font-weight="700" letter-spacing="0.8" class="mono">03 // ZERO FLUFF</text>
+  <text x="670" y="83" fill="#E6EDF3" font-size="13.5" font-weight="600" class="sans">Sarcastic by design.</text>
+  <text x="670" y="107" fill="#8B949E" font-size="12.5" class="sans">Software shouldn't applaud you for</text>
+  <text x="670" y="125" fill="#8B949E" font-size="12.5" class="sans">pressing Enter. Sharp edges, honest</text>
+  <text x="670" y="143" fill="#8B949E" font-size="12.5" class="sans">errors, and respect for your brain.</text>
+</svg>

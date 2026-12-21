@@ -1,17 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 50" width="900" height="50" role="img" aria-label="ENT-01 Footer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 52" width="960" height="52" role="img" aria-label="ENT-01 Footer">
   <defs>
     <linearGradient id="ftrLine" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#A78BFA" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C4B5FD" stop-opacity="1"/>
       <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
     </linearGradient>
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .runner { animation: run 4.6s linear infinite; }
+      @keyframes run { 0% { transform: translateX(-180px); } 100% { transform: translateX(1020px); } }
     </style>
+    <clipPath id="fc"><rect x="0" y="0" width="960" height="4"/></clipPath>
   </defs>
 
-  <rect x="0" y="0" width="900" height="1.5" fill="url(#ftrLine)"/>
-  <text x="0" y="30" fill="#6E7681" font-size="11" letter-spacing="0.6" class="mono">ENT-01 // EOF</text>
-  <text x="450" y="30" text-anchor="middle" fill="#8B949E" font-size="11.5" class="mono">Connection closed. Go fix your own bugs.</text>
-  <text x="900" y="30" text-anchor="end" fill="#484F58" font-size="11" class="mono">github.com/krammyy</text>
+  <rect x="0" y="1" width="960" height="1.5" fill="url(#ftrLine)"/>
+  <g clip-path="url(#fc)"><rect x="0" y="0.5" width="180" height="2.5" fill="url(#pulseBar)" class="runner"/></g>
+  <text x="0" y="32" fill="#6E7681" font-size="11" letter-spacing="0.6" class="mono">ENT-01 // EOF</text>
+  <text x="480" y="32" text-anchor="middle" fill="#8B949E" font-size="11.5" class="mono">Connection closed. Go fix your own bugs.</text>
+  <text x="960" y="32" text-anchor="end" fill="#484F58" font-size="11" class="mono">github.com/krammyy</text>
 </svg>
