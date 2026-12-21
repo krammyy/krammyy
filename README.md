@@ -5,8 +5,8 @@
     </td>
     <td width="39%" valign="middle" align="center">
       <picture>
-        <source media="(prefers-color-scheme: light)" srcset="assets/ent01-rage.webp" />
-        <img src="assets/ent01-idle.webp" width="100%" alt="ENT-01 live optic core" />
+        <source media="(prefers-color-scheme: light)" srcset="assets/ent01-rage.gif" />
+        <img src="assets/ent01-idle.gif" width="100%" alt="ENT-01 live optic core" />
       </picture>
     </td>
   </tr>
@@ -36,7 +36,7 @@
   <table>
     <tr>
       <td width="30%" align="center" valign="middle">
-        <img src="assets/ent01-rage.webp" width="100%" alt="ENT-01 RAGE" />
+        <img src="assets/ent01-rage.gif" width="100%" alt="ENT-01 RAGE" />
       </td>
       <td width="70%" valign="middle">
         <img src="assets/gate-breach.svg" width="100%" alt="BREACH DETECTED" />
