@@ -6,7 +6,7 @@
     <td width="39%" valign="middle" align="center">
       <picture>
         <source media="(prefers-color-scheme: light)" srcset="assets/ent01-rage.gif" />
-        <img src="assets/ent01-scan.gif" width="100%" alt="ENT-01 live optic core" />
+        <img src="assets/ent01-idle.gif" width="100%" alt="ENT-01 live optic core" />
       </picture>
     </td>
   </tr>
