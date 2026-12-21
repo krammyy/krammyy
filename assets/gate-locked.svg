@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 76" width="960" height="76" role="img" aria-label="Sealed Bulkhead - Click to Breach">
+  <defs>
+    <pattern id="hazard" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="16" fill="#F59E0B" fill-opacity="0.16"/>
+    </pattern>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .pulse { animation: p 1.8s ease-in-out infinite; }
+      @keyframes p { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="959" height="75" rx="8" fill="#0D0E14" stroke="#423318" stroke-width="1"/>
+  <rect x="1" y="1" width="12" height="74" rx="2" fill="url(#hazard)"/>
+  <rect x="947" y="1" width="12" height="74" rx="2" fill="url(#hazard)"/>
+
+  <circle cx="34" cy="38" r="4.5" fill="#F59E0B" class="pulse"/>
+  <text x="50" y="34" fill="#F59E0B" font-size="12" font-weight="700" letter-spacing="1.1" class="mono">SECTOR 00 // SEALED BULKHEAD — DO NOT OPEN</text>
+  <text x="50" y="54" fill="#8B949E" font-size="11.5" class="mono">Restricted ENT-01 terminal. Unauthorized clicks will be judged.</text>
+
+  <rect x="758" y="21" width="166" height="34" rx="5" fill="#1C160C" stroke="#78561A" stroke-width="1"/>
+  <text x="841" y="42" text-anchor="middle" fill="#FBBF24" font-size="11.5" font-weight="700" letter-spacing="0.8" class="mono">[ CLICK TO BREACH ]</text>
+</svg>

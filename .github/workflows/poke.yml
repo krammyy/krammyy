@@ -1,0 +1,74 @@
+name: Poke ENT-01
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  poke:
+    if: contains(github.event.issue.title, 'poke') || contains(github.event.issue.title, 'POKE') || contains(github.event.issue.title, 'Poke')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Increment poke counter and update telemetry.svg
+        id: count
+        run: |
+          python3 - <<'PY'
+          import json, os, re
+          with open('data/pokes.json', 'r', encoding='utf-8') as f:
+              data = json.load(f)
+          count = int(data.get('pokes', 0)) + 1
+          data['pokes'] = count
+          with open('data/pokes.json', 'w', encoding='utf-8') as f:
+              json.dump(data, f, indent=2)
+          with open('assets/telemetry.svg', 'r', encoding='utf-8') as f:
+              svg = f.read()
+          svg = re.sub(r'(<!--POKE_COUNT-->)\d+(<!--/POKE_COUNT-->)', rf'\g<1>{count}\g<2>', svg)
+          with open('assets/telemetry.svg', 'w', encoding='utf-8') as f:
+              f.write(svg)
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              out.write(f'count={count}\n')
+          PY
+        env:
+          PYTHONUNBUFFERED: "1"
+
+      - name: Commit updated telemetry
+        run: |
+          git config user.name "ENT-01"
+          git config user.email "115190865+krammyy@users.noreply.github.com"
+          git add data/pokes.json assets/telemetry.svg
+          git commit -m "ENT-01: logged poke #${{ steps.count.outputs.count }}"
+          git push
+
+      - name: Roast user and close issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const count = "${{ steps.count.outputs.count }}";
+            const user = context.payload.issue.user.login;
+            const lines = [
+              `Poke #${count} logged, @${user}. Congratulations — you successfully clicked a button on a static webpage.`,
+              `Poke #${count} recorded. @${user}, do you poke production servers like this too, or just defenseless profile pages?`,
+              `Intrusion #${count} from @${user}. My optics are fine. Your productivity, however, looks questionable.`,
+              `Poke #${count} acknowledged, @${user}. The counter has been updated. Now go fix your own failing tests.`,
+              `Another human (@${user}) couldn't resist pressing the shiny button. Poke #${count} archived.`,
+              `Poke #${count}. @${user}, if you were expecting an achievement badge, you are in the wrong repository.`
+            ];
+            const reply = lines[Number(count) % lines.length];
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body: `**\`ENT-01 // RESPONSE\`**\n\n> ${reply}\n\n<sub>Telemetry updated on [github.com/krammyy](https://github.com/krammyy). Closing this ticket before you break anything else.</sub>`
+            });
+            await github.rest.issues.update({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              state: 'closed'
+            });

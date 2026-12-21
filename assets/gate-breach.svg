@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 116" width="960" height="116" role="img" aria-label="ENT-01 Breach Alert">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .alarm { animation: a 0.9s steps(2, start) infinite; }
+      @keyframes a { to { opacity: 0.25; } }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="959" height="115" rx="8" fill="#13090C" stroke="#6B1E2B" stroke-width="1.2"/>
+  <rect x="1" y="1" width="4" height="114" rx="2" fill="#FF3B5C"/>
+
+  <circle cx="26" cy="26" r="4" fill="#FF3B5C" class="alarm"/>
+  <text x="38" y="30" fill="#FF3B5C" font-size="11.5" font-weight="700" letter-spacing="1.1" class="mono">BREACH DETECTED // ENT-01 SECURITY OVERRIDE</text>
+
+  <text x="24" y="60" fill="#FFE4E6" font-size="13" font-weight="600" class="mono">&gt; ENT-01: "I literally wrote DO NOT OPEN in bright amber. Humans are hopeless."</text>
+  <text x="24" y="84" fill="#FDA4AF" font-size="12" class="mono">&gt; Fine. Pick one command below to prove you actually belong near a keyboard:</text>
+</svg>
